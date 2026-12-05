@@ -1,0 +1,5 @@
+N1 - Package Management Answers
+Name: Marie Anthonette Rodrigueza
+Section: IV-BSIT B
+
+The name is the package identifier used for the Node project. The version follows a project-version format for current releases. The description briefly summarizes the package. The main field names the entry file, while scripts provide named commands such as npm start. Dependencies contain packages required when the application runs. DevDependencies contain tools used during development, such as nodemon. The node_modules folder contains installed package files and is recreated by running npm install, so it is excluded from GitHub because it is large and platform-dependent. package-lock.json records a reproducible dependency version tree and should be committed.

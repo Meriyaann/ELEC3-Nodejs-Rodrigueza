@@ -1,0 +1,12 @@
+N6 - Middleware Answers
+Name: Marie Anthonette Rodrigueza
+Section: IV-BSIT B
+
+Middleware is reusable code that processes an HTTP request before it reaches the final route handler.
+It runs after a request arrives and before the response is sent to the client.
+In this native HTTP server, the runMiddleware function creates a small middleware dispatcher.
+The logger middleware records the request method, URL, and ISO timestamp.
+The logger then calls next() so the request can continue through the middleware stack.
+The JSON header middleware sets Content-Type to application/json; charset=utf-8.
+That middleware also calls next(), allowing the request to reach the route handler.
+Together, the middleware logs incoming requests and ensures API responses use the correct JSON header.
